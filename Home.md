@@ -1,0 +1,3 @@
+# Welcome to the Library_Projects wiki!
+***
+Here is where you can describe the project - it's scope, objectives, timeline, maybe have links to other documents or graphs....
